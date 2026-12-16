@@ -1,1 +1,17 @@
-# egarciajuarez.github.io
+# Eduardo García-Juárez
+
+Extract the ZIP and open `index.html` in a browser. Keep the four main pages, course pages, CV and folders together. Each page contains its own styles, fonts and illustration. No build or external fonts are required. The site works offline except for links to other websites and email.
+
+When opened directly on your computer, `index.html` includes the four main views and CV. The menu opens each view from that same file. On a computer, the CV link opens an embedded five-page preview with a Download PDF link. This also works when opening publications.html or cv.html directly. Keep the extracted folder together for the linked course files. When published, the menu opens four separate HTML pages. Home shows Seville below the introduction on warm ivory (#FAF7EF) and links to andPDE news. Publications starts with the December 2026 CV and lists all 19 papers followed by links to six academic profiles. Teachings groups the courses by university. Contact shows the portrait, email address, office and postal address. All links request a new tab, including the CV. Email links use the visitor’s configured mail application.
+
+## GitHub Pages
+
+Place the extracted files directly in the root of `egarciajuarez.github.io`, including `index.html`, `publications.html`, `teachings.html`, `contact.html`, `assets`, `courses`, and `cv.pdf`. If replacing the older version, remove the retired `research.html`, `events.html`, `search.js`, `assets/mark.svg` and `assets/vortices.svg` files from that version. The former `teaching.html` and `cv.html` addresses still work. Home redirects old section and paper bookmarks to their new pages.
+
+## Maintenance
+
+- Edit the introduction in `index.html` and the bibliography in `publications.html`. The embedded local preview in `index.html` is a snapshot of the other three pages and CV. The local CV previews in `index.html`, `publications.html` and `cv.html` should be regenerated when the PDF changes. The published website always reads the current `cv.pdf` directly. Edits to those files take effect on the hosted site independently of this snapshot. Keep one list in descending year order. Keep the arXiv-based IDs unchanged and number each visible label in order starting at `[1]`. The year in `data-year` should match the visible year and the `datetime` attribute. Search accepts a number in brackets, such as `[5]`. For a published article, link its title to the journal and put the arXiv reference in parentheses after the citation. For a preprint, link its title to arXiv. Keep the new-tab attributes on both links.
+- Replace `cv.pdf` to update the CV. The current file is the original five-page PDF supplied in December 2026.
+- The local fonts, original portrait, Seville illustration and three fluid drawings are embedded for file previews. The three drawings use a single image, `assets/fluids.webp`. The CSS variable `--window` selects the breaking wave for Publications, the crown splash for Teachings and the vortices for Contact. The source assets and font licenses are in `assets`.
+- To update typography, edit the inline style block in the HTML pages. The script at the end of `publications.html` controls publication search. The source copies `styles.css` and `site.js` are included for reference. The site remains readable without JavaScript.
+- Course pages link to 37 PDF volumes in `courses`. A link ending in `#page=12` opens at page 12 in compatible viewers. Page ranges are also printed beside each link.

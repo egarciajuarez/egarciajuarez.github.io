@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://egarciajuarez.github.io/sitemap.xml
