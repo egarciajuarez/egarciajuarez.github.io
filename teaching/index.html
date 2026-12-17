@@ -3,10 +3,14 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Teachings | Eduardo García-Juárez</title>
-  <link rel="canonical" href="https://egarciajuarez.com/teachings.html">
-  <meta http-equiv="refresh" content="0;url=/teachings.html">
+  <title>Teaching | Eduardo García-Juárez</title>
+  <link rel="canonical" href="https://egarciajuarez.com/teaching.html">
+  <script>
+    const fragment = location.hash === '#teachings' ? '' : location.hash;
+    location.replace('../teaching.html' + location.search + fragment);
+  </script>
+  <noscript><meta http-equiv="refresh" content="0;url=../teaching.html"></noscript>
   <style>body{margin:3rem auto;padding:0 1.5rem;max-width:45rem;background:#faf7ef;color:#162a36;font:1.2rem/1.6 Georgia,serif}a{color:#165b65}</style>
 </head>
-<body><p>Eduardo García-Juárez · <a href="/teachings.html">Teachings</a></p></body>
+<body><p>Eduardo García-Juárez · <a href="../teaching.html">Teaching</a></p></body>
 </html>
